@@ -61,21 +61,22 @@ def crop_from_landmarks(image, hand_landmarks):
 
     return cv2.resize(crop, (OUTPUT_SIZE, OUTPUT_SIZE), interpolation=cv2.INTER_AREA)
 
-saved_count = 0
-skipped_files = []
-for file in sorted(INPUT_DIR.glob("P*/*/*.jpg")):
-    image = cv2.imread(str(file))
-    crop = crop_around_hand(image)
-    if crop is None:
-        skipped_files.append(file)  # zapamiętujemy zdjęcia bez wykrytej dłoni
-        continue
-    save_path = OUTPUT_DIR / file.relative_to(INPUT_DIR)  # ta sama ścieżka, ale w nowym folderze
-    save_path.parent.mkdir(parents=True, exist_ok=True)  # tworzy foldery, jeśli ich nie ma
-    cv2.imwrite(str(save_path), crop)
-    saved_count += 1
+if __name__ == "__main__":
+    saved_count = 0
+    skipped_files = []
+    for file in sorted(INPUT_DIR.glob("P*/*/*.jpg")):
+        image = cv2.imread(str(file))
+        crop = crop_around_hand(image)
+        if crop is None:
+            skipped_files.append(file)  # zapamiętujemy zdjęcia bez wykrytej dłoni
+            continue
+        save_path = OUTPUT_DIR / file.relative_to(INPUT_DIR)  # ta sama ścieżka, ale w nowym folderze
+        save_path.parent.mkdir(parents=True, exist_ok=True)  # tworzy foldery, jeśli ich nie ma
+        cv2.imwrite(str(save_path), crop)
+        saved_count += 1
 
-total = saved_count + len(skipped_files)
-print(f"Cropped {saved_count} of {total} images -> {OUTPUT_DIR}")
-print(f"No hand found in {len(skipped_files)} images (they were skipped).")
-for file in skipped_files[:15]:
-    print("  skipped:", file.relative_to(INPUT_DIR))
+    total = saved_count + len(skipped_files)
+    print(f"Cropped {saved_count} of {total} images -> {OUTPUT_DIR}")
+    print(f"No hand found in {len(skipped_files)} images (they were skipped).")
+    for file in skipped_files[:15]:
+        print("  skipped:", file.relative_to(INPUT_DIR))
