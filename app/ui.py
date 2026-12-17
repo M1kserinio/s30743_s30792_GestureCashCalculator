@@ -40,20 +40,22 @@ class UI:
 
         self.draw_panel(img, 10, top_h + 5, w - 10, h - 10)
         ops_str = ", ".join(operations) if operations else "Brak"
-        cv2.putText(img, f"UI 1 | Gest: {mode} | Model: {model} | Wykryto: {ops_str}",
+        cv2.putText(img, f"UI 1 | Gest: {mode} | YOLO: {model} | Wykryto: {ops_str} | {counter.last_operation_msg}",
                     (20, top_h + 28), cv2.FONT_HERSHEY_SIMPLEX, 0.42, (180, 180, 180), 1)
 
         saved = counter.saved_group or "Brak"
-        cv2.putText(img, f"ZAPIS: {saved} zl  |  SUMA: {counter.total_value():.2f} zl  |  STATUS: {counter.last_operation_msg}",
-                    (20, top_h + 55), cv2.FONT_HERSHEY_SIMPLEX, 0.48, (0, 255, 200), 1)
+        cv2.putText(img, f"SUMA: {counter.total_value():.2f} zl  |  ZAPIS: {saved} zl",
+                    (20, top_h + 55), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (0, 255, 255), 2)
 
     # Styl 2 to kwadraty
     def _draw_layout_style2(self, img, w, h, counter, operations, mode, model):
-        self.draw_panel(img, 10, 8, w - 10, 42)
+        self.draw_panel(img, 10, 8, w - 10, 66)
         ops_str = f"[{', '.join(operations)}]" if operations else "[-]"
         saved = counter.saved_group or "Brak"
-        text = f"UI 2 | Gest: {mode} {ops_str} | Model: {model} | Zapis: {saved} zl | Suma: {counter.total_value():.2f} zl | {counter.last_operation_msg}"
+        text = f"UI 2 | Gest: {mode} {ops_str} | YOLO: {model} | {counter.last_operation_msg}"
         cv2.putText(img, text, (20, 29), cv2.FONT_HERSHEY_SIMPLEX, 0.42, (0, 255, 200), 1)
+        money = f"SUMA: {counter.total_value():.2f} zl  |  ZAPIS: {saved} zl"
+        cv2.putText(img, money, (20, 55), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (0, 255, 255), 2)
 
         box_w, box_h = int(w * 0.24), int(h * 0.32)
         m_x, m_y = 15, 15
@@ -72,16 +74,18 @@ class UI:
 
     # Styl 3 to pelny ekran
     def _draw_layout_style3(self, img, w, h, counter, operations, mode, model):
-        self.draw_panel(img, 10, 8, w - 10, 42)
+        self.draw_panel(img, 10, 8, w - 10, 66)
         ops_str = f"[{', '.join(operations)}]" if operations else "[-]"
         saved = counter.saved_group or "Brak"
-        text = f"UI 3 | Gest: {mode} {ops_str} | Model: {model} | ZAPIS: {saved} zl | SUMA: {counter.total_value():.2f} zl | {counter.last_operation_msg}"
+        text = f"UI 3 | Gest: {mode} {ops_str} | YOLO: {model} | {counter.last_operation_msg}"
         cv2.putText(img, text, (20, 29), cv2.FONT_HERSHEY_SIMPLEX, 0.42, (0, 255, 200), 1)
+        money = f"SUMA: {counter.total_value():.2f} zl  |  ZAPIS: {saved} zl"
+        cv2.putText(img, money, (20, 55), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (0, 255, 255), 2)
 
     # Komendy
     def _draw_compact_help(self, img, w, h, ui_system):
         pw, ph = 310, 135
-        x1, y1 = (w - pw - 10, 50) if ui_system != 1 else (w - pw - 10, h - ph - 85)
+        x1, y1 = (w - pw - 10, 74) if ui_system != 1 else (w - pw - 10, h - ph - 85)
         x2, y2 = x1 + pw, y1 + ph
 
         self.draw_panel(img, x1, y1, x2, y2, color=(10, 10, 10), alpha=0.85)
@@ -102,7 +106,7 @@ class UI:
             ("L_POINT", "Dodaj/Licz"),
             ("L_TWO", "Odejmij/Bez"),
             ("L_FIST", "Menu pomoc"),
-            ("L_THUMB", "Klasyfikator"),
+            ("L_THUMB", "YOLO model"),
             ("L_SPREAD", "Tryb A/B/C"),
             ("L_TIGHT", "Zmien UI"),
         ]
