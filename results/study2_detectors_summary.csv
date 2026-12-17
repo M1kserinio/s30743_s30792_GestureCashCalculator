@@ -1,0 +1,5 @@
+model,architecture,params_mln,val_map50_95,test_precision,test_recall,test_f1,test_map50,test_map50_95,no_banknote_images,false_alarm_rate,false_alarms_per_image,ms_cpu,fps_cpu
+yolo11n,CNN + NMS,2.59,0.8514,0.8413,0.8646,0.8528,0.9183,0.8349,95,0.1053,0.105,18.7,53.4
+yolo11s,CNN + NMS,9.43,0.8614,0.9432,0.9315,0.9373,0.9623,0.8854,95,0.1053,0.105,36.7,27.3
+yolo11m,CNN + NMS,20.06,0.7967,0.9165,0.8529,0.8836,0.9398,0.8578,95,0.0632,0.063,94.7,10.6
+rtdetr-l,transformer (bez NMS),32.82,0.8979,0.9843,0.9639,0.974,0.9778,0.9037,95,0.1368,0.137,169.3,5.9

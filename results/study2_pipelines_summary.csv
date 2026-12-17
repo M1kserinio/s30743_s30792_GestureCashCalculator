@@ -1,0 +1,10 @@
+pipeline,type,map50,map50_95,precision,recall,f1,wrong_denomination,missed,extra_boxes,amount_accuracy,amount_ci95_low,amount_ci95_high,amount_mae_pln,no_banknote_images,false_alarm_rate,false_alarms_per_image,ms_cpu,fps_cpu
+yolo11n,sam detektor,0.8844,0.8097,0.8504,0.8504,0.8504,14,5,5,0.8269,0.7596,0.8942,28.56,95,0.1053,0.105,17.7,56.6
+yolo11s,sam detektor,0.9336,0.8551,0.9219,0.9291,0.9255,6,3,4,0.8846,0.8173,0.9423,14.33,95,0.1053,0.105,36.8,27.1
+yolo11m,sam detektor,0.9038,0.8279,0.8702,0.8976,0.8837,9,4,8,0.7981,0.7212,0.875,34.04,95,0.0632,0.063,90.7,11.0
+rtdetr-l,sam detektor,0.9812,0.9038,0.9462,0.9685,0.9572,2,2,5,0.9231,0.8654,0.9618,7.6,95,0.1368,0.137,170.0,5.9
+lokalizator + HOG+SVM,lokalizator + klasyfikator,0.1592,0.147,0.3879,0.3543,0.3704,69,13,2,0.2308,0.1538,0.3173,120.87,95,0.0211,0.021,42.5,23.5
+lokalizator + Kolory+SVM,lokalizator + klasyfikator,0.3197,0.2922,0.5,0.4488,0.473,55,15,2,0.4038,0.3173,0.4904,102.5,95,0.0421,0.042,39.4,25.4
+lokalizator + Prosta CNN,lokalizator + klasyfikator,0.3221,0.2955,0.438,0.4173,0.4274,67,7,1,0.3365,0.25,0.4231,121.35,95,0.0316,0.032,39.0,25.6
+lokalizator + MobileNetV3,lokalizator + klasyfikator,0.7746,0.6972,0.8095,0.8031,0.8063,22,3,2,0.7788,0.7019,0.8558,35.19,95,0.0105,0.011,43.1,23.2
+lokalizator + ResNet-18,lokalizator + klasyfikator,0.9081,0.809,0.9286,0.9213,0.9249,7,3,2,0.9038,0.8459,0.9519,16.44,95,0.0105,0.011,48.0,20.9

@@ -1,0 +1,246 @@
+model,actual,predicted,count
+HOG+SVM,100zl,100zl,15
+HOG+SVM,100zl,10zl,2
+HOG+SVM,100zl,200zl,1
+HOG+SVM,100zl,20zl,6
+HOG+SVM,100zl,500zl,1
+HOG+SVM,100zl,50zl,2
+HOG+SVM,100zl,brak,0
+HOG+SVM,10zl,100zl,3
+HOG+SVM,10zl,10zl,2
+HOG+SVM,10zl,200zl,6
+HOG+SVM,10zl,20zl,5
+HOG+SVM,10zl,500zl,0
+HOG+SVM,10zl,50zl,1
+HOG+SVM,10zl,brak,1
+HOG+SVM,200zl,100zl,7
+HOG+SVM,200zl,10zl,6
+HOG+SVM,200zl,200zl,8
+HOG+SVM,200zl,20zl,3
+HOG+SVM,200zl,500zl,0
+HOG+SVM,200zl,50zl,0
+HOG+SVM,200zl,brak,1
+HOG+SVM,20zl,100zl,4
+HOG+SVM,20zl,10zl,1
+HOG+SVM,20zl,200zl,1
+HOG+SVM,20zl,20zl,12
+HOG+SVM,20zl,500zl,0
+HOG+SVM,20zl,50zl,4
+HOG+SVM,20zl,brak,2
+HOG+SVM,500zl,100zl,2
+HOG+SVM,500zl,10zl,2
+HOG+SVM,500zl,200zl,2
+HOG+SVM,500zl,20zl,6
+HOG+SVM,500zl,500zl,0
+HOG+SVM,500zl,50zl,1
+HOG+SVM,500zl,brak,1
+HOG+SVM,50zl,100zl,6
+HOG+SVM,50zl,10zl,1
+HOG+SVM,50zl,200zl,1
+HOG+SVM,50zl,20zl,4
+HOG+SVM,50zl,500zl,0
+HOG+SVM,50zl,50zl,7
+HOG+SVM,50zl,brak,0
+HOG+SVM,brak,100zl,1
+HOG+SVM,brak,10zl,1
+HOG+SVM,brak,200zl,0
+HOG+SVM,brak,20zl,1
+HOG+SVM,brak,500zl,0
+HOG+SVM,brak,50zl,0
+HOG+SVM,brak,brak,18
+Kolory+SVM,100zl,100zl,11
+Kolory+SVM,100zl,10zl,1
+Kolory+SVM,100zl,200zl,7
+Kolory+SVM,100zl,20zl,3
+Kolory+SVM,100zl,500zl,0
+Kolory+SVM,100zl,50zl,4
+Kolory+SVM,100zl,brak,1
+Kolory+SVM,10zl,100zl,2
+Kolory+SVM,10zl,10zl,5
+Kolory+SVM,10zl,200zl,3
+Kolory+SVM,10zl,20zl,4
+Kolory+SVM,10zl,500zl,0
+Kolory+SVM,10zl,50zl,2
+Kolory+SVM,10zl,brak,2
+Kolory+SVM,200zl,100zl,0
+Kolory+SVM,200zl,10zl,0
+Kolory+SVM,200zl,200zl,10
+Kolory+SVM,200zl,20zl,12
+Kolory+SVM,200zl,500zl,1
+Kolory+SVM,200zl,50zl,1
+Kolory+SVM,200zl,brak,1
+Kolory+SVM,20zl,100zl,0
+Kolory+SVM,20zl,10zl,1
+Kolory+SVM,20zl,200zl,0
+Kolory+SVM,20zl,20zl,20
+Kolory+SVM,20zl,500zl,0
+Kolory+SVM,20zl,50zl,0
+Kolory+SVM,20zl,brak,3
+Kolory+SVM,500zl,100zl,3
+Kolory+SVM,500zl,10zl,0
+Kolory+SVM,500zl,200zl,5
+Kolory+SVM,500zl,20zl,0
+Kolory+SVM,500zl,500zl,1
+Kolory+SVM,500zl,50zl,4
+Kolory+SVM,500zl,brak,1
+Kolory+SVM,50zl,100zl,1
+Kolory+SVM,50zl,10zl,1
+Kolory+SVM,50zl,200zl,0
+Kolory+SVM,50zl,20zl,0
+Kolory+SVM,50zl,500zl,1
+Kolory+SVM,50zl,50zl,14
+Kolory+SVM,50zl,brak,2
+Kolory+SVM,brak,100zl,4
+Kolory+SVM,brak,10zl,0
+Kolory+SVM,brak,200zl,1
+Kolory+SVM,brak,20zl,0
+Kolory+SVM,brak,500zl,0
+Kolory+SVM,brak,50zl,1
+Kolory+SVM,brak,brak,15
+Prosta CNN,100zl,100zl,7
+Prosta CNN,100zl,10zl,10
+Prosta CNN,100zl,200zl,3
+Prosta CNN,100zl,20zl,0
+Prosta CNN,100zl,500zl,1
+Prosta CNN,100zl,50zl,6
+Prosta CNN,100zl,brak,0
+Prosta CNN,10zl,100zl,2
+Prosta CNN,10zl,10zl,11
+Prosta CNN,10zl,200zl,2
+Prosta CNN,10zl,20zl,0
+Prosta CNN,10zl,500zl,2
+Prosta CNN,10zl,50zl,1
+Prosta CNN,10zl,brak,0
+Prosta CNN,200zl,100zl,0
+Prosta CNN,200zl,10zl,12
+Prosta CNN,200zl,200zl,7
+Prosta CNN,200zl,20zl,3
+Prosta CNN,200zl,500zl,2
+Prosta CNN,200zl,50zl,0
+Prosta CNN,200zl,brak,1
+Prosta CNN,20zl,100zl,0
+Prosta CNN,20zl,10zl,10
+Prosta CNN,20zl,200zl,0
+Prosta CNN,20zl,20zl,12
+Prosta CNN,20zl,500zl,0
+Prosta CNN,20zl,50zl,1
+Prosta CNN,20zl,brak,1
+Prosta CNN,500zl,100zl,1
+Prosta CNN,500zl,10zl,8
+Prosta CNN,500zl,200zl,0
+Prosta CNN,500zl,20zl,1
+Prosta CNN,500zl,500zl,3
+Prosta CNN,500zl,50zl,1
+Prosta CNN,500zl,brak,0
+Prosta CNN,50zl,100zl,0
+Prosta CNN,50zl,10zl,3
+Prosta CNN,50zl,200zl,0
+Prosta CNN,50zl,20zl,0
+Prosta CNN,50zl,500zl,0
+Prosta CNN,50zl,50zl,14
+Prosta CNN,50zl,brak,2
+Prosta CNN,brak,100zl,2
+Prosta CNN,brak,10zl,1
+Prosta CNN,brak,200zl,2
+Prosta CNN,brak,20zl,1
+Prosta CNN,brak,500zl,1
+Prosta CNN,brak,50zl,2
+Prosta CNN,brak,brak,12
+MobileNetV3,100zl,100zl,22
+MobileNetV3,100zl,10zl,0
+MobileNetV3,100zl,200zl,1
+MobileNetV3,100zl,20zl,2
+MobileNetV3,100zl,500zl,0
+MobileNetV3,100zl,50zl,2
+MobileNetV3,100zl,brak,0
+MobileNetV3,10zl,100zl,2
+MobileNetV3,10zl,10zl,13
+MobileNetV3,10zl,200zl,0
+MobileNetV3,10zl,20zl,0
+MobileNetV3,10zl,500zl,0
+MobileNetV3,10zl,50zl,2
+MobileNetV3,10zl,brak,1
+MobileNetV3,200zl,100zl,1
+MobileNetV3,200zl,10zl,1
+MobileNetV3,200zl,200zl,21
+MobileNetV3,200zl,20zl,2
+MobileNetV3,200zl,500zl,0
+MobileNetV3,200zl,50zl,0
+MobileNetV3,200zl,brak,0
+MobileNetV3,20zl,100zl,2
+MobileNetV3,20zl,10zl,0
+MobileNetV3,20zl,200zl,1
+MobileNetV3,20zl,20zl,20
+MobileNetV3,20zl,500zl,0
+MobileNetV3,20zl,50zl,1
+MobileNetV3,20zl,brak,0
+MobileNetV3,500zl,100zl,1
+MobileNetV3,500zl,10zl,1
+MobileNetV3,500zl,200zl,1
+MobileNetV3,500zl,20zl,0
+MobileNetV3,500zl,500zl,11
+MobileNetV3,500zl,50zl,0
+MobileNetV3,500zl,brak,0
+MobileNetV3,50zl,100zl,2
+MobileNetV3,50zl,10zl,1
+MobileNetV3,50zl,200zl,1
+MobileNetV3,50zl,20zl,0
+MobileNetV3,50zl,500zl,0
+MobileNetV3,50zl,50zl,14
+MobileNetV3,50zl,brak,1
+MobileNetV3,brak,100zl,0
+MobileNetV3,brak,10zl,0
+MobileNetV3,brak,200zl,0
+MobileNetV3,brak,20zl,0
+MobileNetV3,brak,500zl,0
+MobileNetV3,brak,50zl,0
+MobileNetV3,brak,brak,21
+ResNet-18,100zl,100zl,25
+ResNet-18,100zl,10zl,0
+ResNet-18,100zl,200zl,1
+ResNet-18,100zl,20zl,0
+ResNet-18,100zl,500zl,0
+ResNet-18,100zl,50zl,1
+ResNet-18,100zl,brak,0
+ResNet-18,10zl,100zl,3
+ResNet-18,10zl,10zl,14
+ResNet-18,10zl,200zl,0
+ResNet-18,10zl,20zl,0
+ResNet-18,10zl,500zl,0
+ResNet-18,10zl,50zl,1
+ResNet-18,10zl,brak,0
+ResNet-18,200zl,100zl,0
+ResNet-18,200zl,10zl,0
+ResNet-18,200zl,200zl,22
+ResNet-18,200zl,20zl,3
+ResNet-18,200zl,500zl,0
+ResNet-18,200zl,50zl,0
+ResNet-18,200zl,brak,0
+ResNet-18,20zl,100zl,1
+ResNet-18,20zl,10zl,0
+ResNet-18,20zl,200zl,0
+ResNet-18,20zl,20zl,22
+ResNet-18,20zl,500zl,0
+ResNet-18,20zl,50zl,1
+ResNet-18,20zl,brak,0
+ResNet-18,500zl,100zl,0
+ResNet-18,500zl,10zl,1
+ResNet-18,500zl,200zl,0
+ResNet-18,500zl,20zl,0
+ResNet-18,500zl,500zl,13
+ResNet-18,500zl,50zl,0
+ResNet-18,500zl,brak,0
+ResNet-18,50zl,100zl,1
+ResNet-18,50zl,10zl,0
+ResNet-18,50zl,200zl,0
+ResNet-18,50zl,20zl,0
+ResNet-18,50zl,500zl,0
+ResNet-18,50zl,50zl,17
+ResNet-18,50zl,brak,1
+ResNet-18,brak,100zl,0
+ResNet-18,brak,10zl,0
+ResNet-18,brak,200zl,0
+ResNet-18,brak,20zl,0
+ResNet-18,brak,500zl,0
+ResNet-18,brak,50zl,0
+ResNet-18,brak,brak,21

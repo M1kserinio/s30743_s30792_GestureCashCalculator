@@ -1,0 +1,36 @@
+model,condition,value,samples,accuracy,f1_macro,amount_mae_pln
+HOG+SVM,object_count,0,21,0.8571,0.2308,6.19
+HOG+SVM,object_count,1,88,0.1705,0.1305,136.93
+HOG+SVM,object_count,2,18,0.7222,0.5933,23.33
+HOG+SVM,object_count,3,21,0.7619,0.6586,17.62
+HOG+SVM,source,bez_dloni_mix,40,0.75,0.6229,19.75
+HOG+SVM,source,tlo,21,0.8571,0.2308,6.19
+HOG+SVM,source,z_dlonia,87,0.1609,0.1243,138.51
+Kolory+SVM,object_count,0,21,0.7143,0.2083,30.95
+Kolory+SVM,object_count,1,88,0.4886,0.4045,93.75
+Kolory+SVM,object_count,2,18,0.5,0.4643,65.0
+Kolory+SVM,object_count,3,21,0.4286,0.2667,62.86
+Kolory+SVM,source,bez_dloni_mix,40,0.475,0.3258,62.25
+Kolory+SVM,source,tlo,21,0.7143,0.2083,30.95
+Kolory+SVM,source,z_dlonia,87,0.4828,0.3981,94.83
+Prosta CNN,object_count,0,21,0.5714,0.1039,58.57
+Prosta CNN,object_count,1,88,0.375,0.3315,120.0
+Prosta CNN,object_count,2,18,0.5556,0.5743,55.0
+Prosta CNN,object_count,3,21,0.5238,0.487,55.71
+Prosta CNN,source,bez_dloni_mix,40,0.55,0.56,54.0
+Prosta CNN,source,tlo,21,0.5714,0.1039,58.57
+Prosta CNN,source,z_dlonia,87,0.3678,0.3208,121.38
+MobileNetV3,object_count,0,21,1.0,1.0,0.0
+MobileNetV3,object_count,1,88,0.8295,0.718,25.0
+MobileNetV3,object_count,2,18,0.7778,0.6113,18.33
+MobileNetV3,object_count,3,21,0.6667,0.6819,30.95
+MobileNetV3,source,bez_dloni_mix,40,0.725,0.7115,24.5
+MobileNetV3,source,tlo,21,1.0,1.0,0.0
+MobileNetV3,source,z_dlonia,87,0.8276,0.7162,25.29
+ResNet-18,object_count,0,21,1.0,1.0,0.0
+ResNet-18,object_count,1,88,0.9091,0.7832,12.27
+ResNet-18,object_count,2,18,0.8889,0.9136,14.44
+ResNet-18,object_count,3,21,0.8095,0.8267,17.14
+ResNet-18,source,bez_dloni_mix,40,0.85,0.8666,15.5
+ResNet-18,source,tlo,21,1.0,1.0,0.0
+ResNet-18,source,z_dlonia,87,0.908,0.7821,12.41

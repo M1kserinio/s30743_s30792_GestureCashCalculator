@@ -1,0 +1,46 @@
+pipeline,condition,value,images,f1,amount_accuracy,amount_mae_pln
+yolo11n,source,bez_dloni_mix,17,0.9367,0.9412,11.76
+yolo11n,source,z_dlonia,87,0.8114,0.8046,31.84
+yolo11n,object_count,1,88,0.8136,0.8068,31.48
+yolo11n,object_count,2,9,0.9444,1.0,0.0
+yolo11n,object_count,3,7,0.9268,0.8571,28.57
+yolo11s,source,bez_dloni_mix,17,0.9744,0.8824,23.53
+yolo11s,source,z_dlonia,87,0.904,0.8851,12.53
+yolo11s,object_count,1,88,0.905,0.8864,12.39
+yolo11s,object_count,2,9,0.9714,0.8889,22.22
+yolo11s,object_count,3,7,0.9756,0.8571,28.57
+yolo11m,source,bez_dloni_mix,17,0.962,0.8824,22.94
+yolo11m,source,z_dlonia,87,0.8492,0.7816,36.21
+yolo11m,object_count,1,88,0.8508,0.7841,35.8
+yolo11m,object_count,2,9,0.9444,0.8889,21.11
+yolo11m,object_count,3,7,0.9756,0.8571,28.57
+rtdetr-l,source,bez_dloni_mix,17,0.9873,0.9412,11.76
+rtdetr-l,source,z_dlonia,87,0.9438,0.9195,6.78
+rtdetr-l,object_count,1,88,0.9444,0.9205,6.7
+rtdetr-l,object_count,2,9,1.0,1.0,0.0
+rtdetr-l,object_count,3,7,0.9756,0.8571,28.57
+lokalizator + HOG+SVM,source,bez_dloni_mix,17,0.7895,0.4706,57.65
+lokalizator + HOG+SVM,source,z_dlonia,87,0.1796,0.1839,133.22
+lokalizator + HOG+SVM,object_count,1,88,0.1893,0.1932,131.7
+lokalizator + HOG+SVM,object_count,2,9,0.8,0.5556,43.33
+lokalizator + HOG+SVM,object_count,3,7,0.7692,0.2857,84.29
+lokalizator + Kolory+SVM,source,bez_dloni_mix,17,0.4474,0.1176,138.24
+lokalizator + Kolory+SVM,source,z_dlonia,87,0.4848,0.4598,95.52
+lokalizator + Kolory+SVM,object_count,1,88,0.491,0.4659,94.43
+lokalizator + Kolory+SVM,object_count,2,9,0.4444,0.1111,141.11
+lokalizator + Kolory+SVM,object_count,3,7,0.4211,0.0,154.29
+lokalizator + Prosta CNN,source,bez_dloni_mix,17,0.5316,0.1765,122.94
+lokalizator + Prosta CNN,source,z_dlonia,87,0.3787,0.3678,121.03
+lokalizator + Prosta CNN,object_count,1,88,0.386,0.375,119.66
+lokalizator + Prosta CNN,object_count,2,9,0.5556,0.2222,110.0
+lokalizator + Prosta CNN,object_count,3,7,0.4878,0.0,157.14
+lokalizator + MobileNetV3,source,bez_dloni_mix,17,0.7595,0.5294,54.12
+lokalizator + MobileNetV3,source,z_dlonia,87,0.8276,0.8276,31.49
+lokalizator + MobileNetV3,object_count,1,88,0.8295,0.8295,31.14
+lokalizator + MobileNetV3,object_count,2,9,0.7778,0.6667,36.67
+lokalizator + MobileNetV3,object_count,3,7,0.7317,0.2857,84.29
+lokalizator + ResNet-18,source,bez_dloni_mix,17,0.8861,0.7059,39.41
+lokalizator + ResNet-18,source,z_dlonia,87,0.9425,0.9425,11.95
+lokalizator + ResNet-18,object_count,1,88,0.9432,0.9432,11.82
+lokalizator + ResNet-18,object_count,2,9,0.8889,0.7778,28.89
+lokalizator + ResNet-18,object_count,3,7,0.878,0.5714,58.57
